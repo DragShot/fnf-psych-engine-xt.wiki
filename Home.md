@@ -4,7 +4,7 @@ Welcome to this wiki! **Psych Engine XTended** (or **Psych-XT** for short) is a 
 
 # Features
 
-On top of everything Psych Engine brings out of the box for easier modding, Psych-XT includes more goodies of its own. Some of these features work nicely for novice modders, while some others are intended to take advantage my relatively experienced scripters:
+On top of everything Psych Engine brings out of the box for easier modding, Psych-XT includes more goodies of its own. Some of these features work nicely for novice modders, while some others are intended to be leveraged by relatively experienced scripters:
 
 > **Note:** Psych-XT is tailored to work with modfolders. While the examples skip the modfolder name from paths, we recommend always packing the content of your mod inside a modfolder.
 
