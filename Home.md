@@ -18,7 +18,7 @@ You may, however, still resort to a script if you want to display more stuff or 
 
 ## Character dialogue sounds
 
-By default, Psych-XT will look for sounds in `mods/sounds/dialogue/` with the name of a character (for instance, `boyfriend.ogg`) in order to play them as type sounds. This way you can customize the sound effects of your dialogues easily, simply by placing songs with the right names.
+By default, Psych-XT will look for sounds in `mods/sounds/dialogue/` with the name of a character (for instance, `boyfriend.ogg`) in order to play them as typing sounds. This way you can customize the sound effects of your dialogues easily, simply by placing sound files with the right names.
 
 ## Localization support for in-game dialogues
 
@@ -43,7 +43,7 @@ The `<langCode>` piece will be used to search for dialogue assets, while the `<L
 
 When you're loading a dialogue file, the engine will first look for a locale variant of that file. For instance, for the language "Spanish (Español)", the file `dialogue.es.json` will be looked for first, and if it's not found, `dialogue.json` will be loaded instead. No other stock asset loading mechanism leverages this by default, but this may change in a future update.
 
-Of course, this doesn't mean your scripts can't make use of this system! Just call `getLangCode()` and `getLangName()` from within a Lua script and you will get access to the chosen language code and name, then you may load sounds and images depending on the player's choice. You can also create text labels using actual fonts, breaking past the character limits of the game's own bitmapfonts.
+Of course, this doesn't mean your scripts can't make use of this system! Just call `getLangCode()` and `getLangName()` from within a Lua script and you will get access to the chosen language code and name, then you may load sounds and images depending on the player's choice. You can also create text labels using actual fonts, breaking past the character limits of the game's own bitmap-based fonts.
 
 ## Extended character set for the bitmap fonts
 
@@ -63,7 +63,7 @@ Would you like to include your own intro texts? Those short messages before the 
 
 Not only is this project a spin-off of Psych Engine, but the LuaJIT runtime bridge has been forked for it as well. Some improvements have come with this:
 
-- Some Lua functions provided by Psych have been extended with one or two extra parameter, for more flexibility.
+- Some Lua functions provided by Psych have been extended with one or two extra parameters, for more flexibility.
 - Some new functions have been added, most of them are mainly tailored for menu states.
 - Lua functions no longer return their first parameter when they have nothing to return, or they were supposed to return `nil`.
 - Stacking calls from within tables and functions no longer crashes the game.
